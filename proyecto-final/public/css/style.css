@@ -1,0 +1,416 @@
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(236, 144, 142);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1, h2, h3, p {
+    font-family: 'Playfair Display', serif;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+header {
+    background-color: white;
+    padding-bottom: 10px;
+}
+
+h1 {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+nav {
+    background-color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(143, 12, 12);
+}
+
+.sitio:hover {
+    color: #ec9292;
+}
+
+.sectionindex {
+    background-color: white;
+    flex: 3;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Form registro */
+
+.aside-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 28px 24px;
+    width: 320px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.aside-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+.form-floating {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-floating label {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.form-floating input {
+    border: 1px solid #cfcfcf;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 0.95rem;
+}
+
+.form-floating button {
+    margin-top: 16px;
+    background: #8b0000;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.form-floating button:hover {
+    background: #a00000;
+}
+
+footer {
+    background-color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border-top: 2px solid rgb(143, 12, 12);
+}
+
+/* HOME */
+
+.sectionindex {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.sectionindex article {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sectionindex article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.sectionindex a {
+    color: inherit;
+    text-decoration: none;
+    display: block;
+}
+
+.sectionindex img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover; 
+}
+
+.sectionindex h3 {
+    font-size: 1.1em;
+    margin: 10px 15px 5px;
+}
+
+.sectionindex p {
+    font-size: 0.9em;
+    color: #555;
+    margin: 0 15px 15px;
+}
+
+/* CARRUSEL HORIZONTAL PELIGROSAS */
+
+.carousel {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding: 1rem;
+    background-color: white;
+    flex: 3;
+    padding: 20px;
+    border-radius: 8px;
+    }
+
+.card {
+    min-width: 250px;
+    height: 300px;
+    background: #e0e0e0;
+    padding: 1rem;
+    scroll-snap-align: start;
+    width: 260px;
+    
+    }
+
+.card .img {
+    background: #fff;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+    }
+
+.card .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         
+    display: block;
+    }
+
+
+/* CARRUSEL VERTICAL GLOSARIO */
+
+.carousel-vertical {
+    max-width: 100%;
+    width: 100%;
+    height: 350px;          
+    padding: 16px;
+    overflow-y: auto;       
+    border-radius: 12px;
+    background: #fff;
+}
+
+.card-row {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 16px;
+    align-items: center;
+    background: #e0e0e0;
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+.card-row .img img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card-row p {
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Form consulta */
+
+.aside-form {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 14px;
+    width: 300px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.aside-form h3 {
+    margin-bottom: 16px;
+    font-size: 1.2rem;
+}
+
+.aside-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.aside-form label {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.aside-form input,
+.aside-form textarea {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 8px;
+    font-family: inherit;
+}
+
+.aside-form textarea {
+    resize: none;
+}
+
+.aside-form button {
+    margin-top: 10px;
+    background: #8b0000;   
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.aside-form button:hover {
+    background: #a00000;
+}
+
+
+/* Iconos redes */
+
+.social {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    justify-content: center;
+}
+
+.social path {
+    width: 50px;
+    height: 50px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8b0000; 
+    font-size: 18px;
+}
+
+/* Icono araña */
+
+.social i {
+    width: 42px;
+    height: 42px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8b0000;
+    font-size: 18px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+
+/* sobre nosotros */
+
+.about {
+    background: #ffffff;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 18px;
+    max-width: 1200px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.about h2 {
+    color: #8b0000;           
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.about h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #8b0000;
+    margin-top: 8px;
+    border-radius: 2px;
+}
+
+.about p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 16px;
+}
+
+/* Titulos */
+
+h1, h2 {
+    color: #8b0000;           
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    position: relative;
+    margin: 30px;
+}
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #8b0000;
+    margin-top: 8px;
+    border-radius: 2px;
+}
+
+
+/* titulo section index */
+
+.titulo-seccion {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #8b0000;
+    margin-bottom: 16px;
+    padding-left: 8px;
+}
+
+
+/* responsive */
+
+@media (max-width: 900px) {
+    main {
+        flex-direction: column;
+    }
+
+    .aside-card {
+        width: 100%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+}
